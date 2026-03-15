@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WestCoast Education</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>WestCoast Education</h1>
+        <p>Professionell kompetensutveckling</p>
+    </header>
+
+    <main class="container">
+        <input type="text" id="search-bar" placeholder="Sök efter din nästa kurs...">
+        
+        <button id="admin-login-btn">Logga in som Admin</button>
+
+        <section id="admin-dashboard" class="admin-only">
+            <h2>Admin Dashboard</h2>
+            <form id="course-form">
+                <input type="text" id="title" placeholder="Kursnamn" required>
+                <input type="text" id="courseNumber" placeholder="Kursnummer" required>
+                <input type="number" id="days" placeholder="Antal dagar" required>
+                <input type="number" id="cost" placeholder="Kostnad" required>
+                <input type="text" id="teacher" placeholder="Lärare" required>
+                <button type="submit">Spara kurs</button>
+            </form>
+        </section>
+
+        <div id="course-list"></div>
+    </main>
+
+    <footer>
+        <p>WestCoast Education &copy; 2026 | Professionell kompetensutveckling för framtiden</p>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>

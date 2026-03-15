@@ -1,0 +1,112 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Systemutveckling med React",
+      "courseNumber": "WEB101",
+      "days": 5,
+      "cost": 12000,
+      "teacher": "Anna Andersson",
+      "rating": 4.8,
+      "format": "Klassrum",
+      "date": "2026-04-10",
+      "description": "Lär dig bygga moderna webbapplikationer med React."
+    },
+    {
+      "id": 2,
+      "title": "Mobil apputveckling",
+      "courseNumber": "MOB202",
+      "days": 8,
+      "cost": 15000,
+      "teacher": "Erik Berg",
+      "rating": 4.5,
+      "format": "Hybrid",
+      "date": "2026-05-15",
+      "description": "Skapa appar för både iOS och Android med React Native."
+    },
+    {
+      "id": 3,
+      "title": "Backend med Node.js",
+      "courseNumber": "BE303",
+      "days": 10,
+      "cost": 18000,
+      "teacher": "Sara Lind",
+      "rating": 4.9,
+      "format": "Distans",
+      "date": "2026-06-01",
+      "description": "Bemästra server-side programmering med Node.js och Express."
+    },
+    {
+      "id": 4,
+      "title": "UX-design Grundkurs",
+      "courseNumber": "UX101",
+      "days": 4,
+      "cost": 9000,
+      "teacher": "Johan Holm",
+      "rating": 4.7,
+      "format": "Klassrum",
+      "date": "2026-04-20",
+      "description": "Förstå användarens behov och designa intuitiva gränssnitt."
+    },
+    {
+      "id": 5,
+      "title": "Python för Data Science",
+      "courseNumber": "DS505",
+      "days": 12,
+      "cost": 22000,
+      "teacher": "Maria Nyström",
+      "rating": 4.6,
+      "format": "Distans",
+      "date": "2026-07-10",
+      "description": "Analysera data och skapa modeller med kraftfulla Python-bibliotek."
+    },
+    {
+      "id": 6,
+      "title": "Cloud Computing med AWS",
+      "courseNumber": "AWS404",
+      "days": 6,
+      "cost": 20000,
+      "teacher": "Per Ek",
+      "rating": 4.8,
+      "format": "Hybrid",
+      "date": "2026-05-20",
+      "description": "Lär dig driftsätta skalbara applikationer i molnet."
+    },
+    {
+      "id": 7,
+      "title": "Cybersäkerhet för företag",
+      "courseNumber": "SEC101",
+      "days": 4,
+      "cost": 16000,
+      "teacher": "Marcus Holm",
+      "rating": 4.9,
+      "format": "Hybrid",
+      "date": "2026-08-05",
+      "description": "Skydda företagets tillgångar mot moderna hot och intrångsförsök."
+    },
+    {
+      "id": 8,
+      "title": "Agil Projektledning",
+      "courseNumber": "AGI202",
+      "days": 5,
+      "cost": 11000,
+      "teacher": "Helena Vester",
+      "rating": 4.7,
+      "format": "Klassrum",
+      "date": "2026-08-20",
+      "description": "Effektivisera arbetet med Scrum och Kanban-metodik."
+    },
+    {
+      "id": 9,
+      "title": "Digital Marknadsföring",
+      "courseNumber": "MKT303",
+      "days": 7,
+      "cost": 13500,
+      "teacher": "David Lind",
+      "rating": 4.5,
+      "format": "Distans",
+      "date": "2026-09-01",
+      "description": "Strategier för SEO, SEM och innehållsskapande i sociala medier."
+    }
+  ]
+}
