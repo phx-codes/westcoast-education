@@ -4,7 +4,6 @@ En webbapplikation för att söka, boka och administrera kurser.
 
 ## Funktioner
 * Sök efter kurser i realtid.
-* Filtrera på format (Distans, Klassrum, Hybrid).
 * Admin-läge för att lägga till och ta bort kurser.
 * Sparar admin-status i webbläsaren.
 
