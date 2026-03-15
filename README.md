@@ -1,6 +1,7 @@
 # WestCoast Education - Kursportal
 
 En webbapplikation för att söka, boka och administrera kurser.
+
 [![Prova här](https://img.shields.io/badge/DEMO-Prova%20Hemsidan-brightgreen?style=for-the-badge)](https://phx-codes.github.io/westcoast-education/)
 
 ## Funktioner
